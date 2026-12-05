@@ -10,7 +10,7 @@ authors = [{ name = "Nathan / RetireGolden, LLC" }]
 [project.optional-dependencies]
 dev = [
   "bandit==1.9.4",
-  "coverage==7.17.5",
+  "coverage==7.18.0",
   "mypy==2.4.1",
   "pytest==9.2.0",
   "ruff==0.17.6",
